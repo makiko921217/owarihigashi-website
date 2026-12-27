@@ -31,12 +31,5 @@
       "place": "TKEスポーツセンター（十四山）"
     }
   ],
-  "examButtons": [
-    {
-      "id": "1791553401940-0x3qxw",
-      "label": "令和８年度秋季級位審査会のお知らせ",
-      "pdfUrl": "/pdf/2026-1-mv10ov3t.pdf",
-      "pdfName": "2026.-1 級審査要項.pdf"
-    }
-  ]
+  "examButtons": []
 }
