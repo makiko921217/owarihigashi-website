@@ -31,5 +31,12 @@
       "place": "TKEスポーツセンター（十四山）"
     }
   ],
-  "examButtons": []
+  "examButtons": [
+    {
+      "id": "1798608022847-hu9j5d",
+      "label": "級位審査会のお知らせ",
+      "pdfUrl": "/pdf/2027-1-my9ozrgo.pdf",
+      "pdfName": "2027.-1 級審査要項.pdf"
+    }
+  ]
 }
